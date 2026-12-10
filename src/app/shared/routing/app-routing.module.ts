@@ -6,7 +6,6 @@ import { ProductsComponent } from "../components/products/products.component";
 import { FairsComponent } from "../components/fairs/fairs.component";
 
 const routes: Routes = [
-
     {
         path: 'home',
         component: HomeComponent
@@ -35,8 +34,8 @@ const routes: Routes = [
 ]
 
 @NgModule({
-    imports: [RouterModule.forRoot(routes)],
-    exports: [RouterModule]
+    // imports: [RouterModule.forRoot(routes)],
+    // exports: [RouterModule]
 })
 
 export class AppRoutingModule {
